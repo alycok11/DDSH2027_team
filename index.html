@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>동덕신한 산학협력 팀 구성 신청</title>
+<meta name="description" content="동덕 × 신한 산학협력 프로젝트 팀 구성 신청서">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<script>
+// ▼ 제출을 받을 구글 Apps Script 웹 앱 주소를 따옴표 안에 붙여 넣으세요 (README 3단계)
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwQvM2ZZmo4dmw4Q0v4fSf8VFlC03TCVIY711z-ujBlYEetK64Cx96gbaWllTequ4kMiw/exec";
+</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f2,#28223a);--card:light-dark(#fff,#322b48);--ink:light-dark(#3a3253,#f6ecdf);--mute:light-dark(#7b7090,#b9add0);--line:light-dark(#e8dde3,#4a4266);--soft:light-dark(#f4ecee,#3a3354);--y:#e8c26a;--yink:#3a3253;--lav:#b6a8d6;--bad:light-dark(#c45f4a,#f0a08a);--ok:light-dark(#4f6b52,#a9d3ad);--f:"Pretendard",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip}
+h1,h2{line-height:1.15;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:600}
+button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}.mute{color:var(--mute)}.small{font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{background:var(--card);border-bottom:1px solid var(--line);border-top:6px solid var(--lav)}
+header .wrap{padding-block:32px 24px}
+header h1{font-size:clamp(30px,6vw,44px);font-weight:800;letter-spacing:-.02em}
+header p{margin:6px 0 0}
+
+main{padding-block:32px 72px}
+.ask{display:grid;gap:12px}.ask h2{font-size:clamp(24px,5vw,32px);font-weight:800}
+.yn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
+.yn button{min-height:96px;border-radius:16px;border:2px solid var(--line);display:grid;gap:2px;place-content:center;text-align:center;background:var(--soft)}
+.yn button b{font-size:26px;font-weight:800}.yn button span{font-size:14px;color:var(--mute);font-weight:500}
+.yn button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--yink)}.yn button[aria-pressed=true] span{color:#5e5276}
+
+form{display:grid;gap:22px;padding-top:28px;margin-top:28px;border-top:1px solid var(--line)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:560px){.row2{grid-template-columns:minmax(0,1fr)}}
+label.f{display:grid;gap:6px;font-weight:600}
+label.f input{min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:16px;font-weight:400}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
+legend{font-weight:600;padding:0;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--soft)}
+.chip input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip input:focus-visible+span{outline:3px solid var(--y);outline-offset:2px}
+.formact{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.msg{font-weight:600}.msg.bad{color:var(--bad)}.msg.ok{color:var(--ok)}
+.notice{font-size:14px;background:var(--soft);border-radius:12px;padding:12px 14px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+.done{border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:12px;background:var(--card);margin-top:28px}
+.slab{background:var(--y);color:var(--yink);border-radius:12px;padding:14px 16px;font-weight:700}
+.kv{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:6px 12px;font-size:15px;margin:0}.kv dt{color:var(--mute)}.kv dd{margin:0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>팀 구성 신청</h1>
+    <p class="mute">동덕 × 신한 산학협력 프로젝트 · 팀당 2~4명</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <p id="setupWarn" class="notice" hidden>관리자 안내: 아직 제출 주소(SCRIPT_URL)가 설정되지 않았습니다. README를 참고해 index.html에 주소를 넣어 주세요.</p>
+
+  <section class="ask" aria-labelledby="askQ">
+    <h2 id="askQ">팀 구성을 완료했습니까?</h2>
+    <p class="mute" style="margin:0">이미 함께할 팀원이 정해졌으면 ‘예’, 아직 팀이 없어 편성을 원하면 ‘아니오’를 누르세요.</p>
+    <div class="yn">
+      <button type="button" data-yn="team" aria-pressed="false"><b>예</b><span>팀 구성을 완료했어요</span></button>
+      <button type="button" data-yn="seek" aria-pressed="false"><b>아니오</b><span>팀 편성을 희망해요</span></button>
+    </div>
+  </section>
+
+  <form id="form" novalidate hidden>
+    <p id="formIntro" class="mute" style="margin:0"></p>
+    <label class="f" id="teamNameRow"><span>팀명 <span class="mute small" style="font-weight:500">(예선 PT제출 전까지 변경 가능)</span></span>
+      <input id="teamName" autocomplete="off" maxlength="40" placeholder="예: 한류트레블">
+    </label>
+    <div class="row2">
+      <label class="f">이름<input id="name" autocomplete="name" maxlength="30"></label>
+      <label class="f">학번<input id="sid" inputmode="numeric" autocomplete="off" maxlength="20"></label>
+    </div>
+    <div class="row2">
+      <label class="f">주전공<input id="major" autocomplete="off" maxlength="40" placeholder="예: 경영학과"></label>
+      <label class="f">복수/연계/부전공<input id="minor" autocomplete="off" maxlength="40" placeholder="없으면 비워두세요"></label>
+    </div>
+    <fieldset>
+      <legend>기여 가능 역할 <span class="mute small">(여러 개 선택)</span></legend>
+      <div class="chips" id="roles"></div>
+      <label class="f" id="otherRow" hidden>기타 역할 내용<input id="otherText" autocomplete="off" maxlength="60"></label>
+    </fieldset>
+    <fieldset id="sizeRow">
+      <legend>희망 팀원 수</legend>
+      <div class="chips" id="sizes"></div>
+    </fieldset>
+    <fieldset>
+      <legend>계정 확보 여부 <span class="mute small">(프로젝트용 데이터 계정)</span></legend>
+      <div class="chips" id="accts"></div>
+      <label class="f" id="emailRow" hidden><span>동덕 이메일 <span class="mute small" style="font-weight:500">(계정 발급에 사용)</span></span>
+        <input id="email" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="아이디@dongduk.ac.kr">
+      </label>
+    </fieldset>
+    <fieldset>
+      <legend>학적상태</legend>
+      <div class="chips" id="stats"></div>
+      <label class="f" id="statusOtherRow" hidden>기타 학적상태 내용<input id="statusOther" autocomplete="off" maxlength="40"></label>
+    </fieldset>
+    <label class="hp" aria-hidden="true">비워두세요<input id="website" tabindex="-1" autocomplete="off"></label>
+    <p class="notice" style="margin:0">입력한 정보는 팀 구성에만 사용되며 담당 교수자만 확인합니다. 같은 학번으로 다시 제출하면 이전 내용이 새 내용으로 바뀝니다.</p>
+    <div class="formact">
+      <button class="pri" type="submit" id="submitBtn">제출하기</button>
+      <span id="formMsg" class="msg" role="status"></span>
+    </div>
+  </form>
+
+  <section class="done" id="done" hidden aria-live="polite"></section>
+</main>
+
+<script>
+{
+const ROLES=["K관광활성화전략제안","PPT디자인","신한데이터분석","외부데이터분석","발표","기타","미정"];
+const ACCT=["확보 가능성 높음","확보 불가"];
+const STAT=["재학생","휴학생/졸업유예생","기타"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const configured=/^https:\/\/script\.google\.com\//.test(SCRIPT_URL);
+$("setupWarn").hidden=configured;
+let mode="";
+
+$("roles").innerHTML=ROLES.map(r=>`<label class="chip"><input type="checkbox" name="role" value="${r}"><span>${r}</span></label>`).join("");
+$("sizes").innerHTML=[2,3,4].map(n=>`<label class="chip"><input type="radio" name="size" value="${n}"><span>${n}명</span></label>`).join("");
+$("accts").innerHTML=ACCT.map((v,i)=>`<label class="chip"><input type="radio" name="acct" value="${v}"><span>${i+1}. ${v}</span></label>`).join("");
+$("stats").innerHTML=STAT.map(s=>`<label class="chip"><input type="radio" name="stat" value="${s}"><span>${s}</span></label>`).join("");
+$("roles").addEventListener("change",()=>{$("otherRow").hidden=!document.querySelector('input[name=role][value="기타"]').checked});
+$("accts").addEventListener("change",()=>{$("emailRow").hidden=document.querySelector("input[name=acct]:checked")?.value!==ACCT[0]});
+const DD=/^[^\s@]+@([a-z0-9-]+\.)*dongduk\.ac\.kr$/i;
+$("stats").addEventListener("change",()=>{$("statusOtherRow").hidden=document.querySelector("input[name=stat]:checked")?.value!=="기타"});
+
+function applyMode(){
+  for(const b of document.querySelectorAll("[data-yn]"))b.setAttribute("aria-pressed",b.dataset.yn===mode);
+  $("form").hidden=!mode;if(!mode)return;
+  const seek=mode==="seek";
+  $("teamNameRow").hidden=seek;$("sizeRow").hidden=!seek;
+  $("formIntro").textContent=seek
+    ?"‘아니오’를 선택했습니다. 교수자가 희망 인원, 계정 확보 여부, 역할을 고려해 팀을 편성합니다."
+    :"‘예’를 선택했습니다. 팀원 모두 각자 이 양식을 제출해 주세요. 같은 팀은 팀명을 똑같이 적어야 합니다.";
+  $("formMsg").textContent="";
+}
+for(const b of document.querySelectorAll("[data-yn]"))b.addEventListener("click",()=>{
+  mode=b.dataset.yn;applyMode();$("done").hidden=true;
+  $("form").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});
+});
+
+function readForm(){
+  const roles=[...document.querySelectorAll("input[name=role]:checked")].map(x=>x.value);
+  const status=document.querySelector("input[name=stat]:checked")?.value||"";
+  const account=document.querySelector("input[name=acct]:checked")?.value||"";
+  return{
+    done:mode==="team"?"예":"아니오",
+    teamName:mode==="team"?$("teamName").value.trim():"",
+    name:$("name").value.trim(),sid:$("sid").value.trim(),
+    major:$("major").value.trim(),minor:$("minor").value.trim(),
+    roles:roles.join(", "),otherRole:roles.includes("기타")?$("otherText").value.trim():"",
+    size:mode==="seek"?(document.querySelector("input[name=size]:checked")?.value||""):"",
+    account,email:account===ACCT[0]?$("email").value.trim():"",
+    status,statusOther:status==="기타"?$("statusOther").value.trim():"",
+    website:$("website").value
+  };
+}
+function check(d){
+  if(mode==="team"&&!d.teamName)return"팀명을 입력해 주세요.";
+  if(!d.name)return"이름을 입력해 주세요.";
+  if(!/^[0-9A-Za-z-]{4,20}$/.test(d.sid))return"학번을 정확히 입력해 주세요.";
+  if(!d.major)return"주전공을 입력해 주세요.";
+  if(!d.roles)return"기여 가능 역할을 하나 이상 선택해 주세요.";
+  if(mode==="seek"&&!d.size)return"희망 팀원 수를 선택해 주세요.";
+  if(!d.account)return"계정 확보 여부를 선택해 주세요.";
+  if(d.account===ACCT[0]&&!DD.test(d.email))return"동덕 이메일(@dongduk.ac.kr)을 정확히 입력해 주세요.";
+  if(!d.status)return"학적상태를 선택해 주세요.";
+  return"";
+}
+function showDone(d,updated){
+  const s=$("done");s.hidden=false;
+  s.innerHTML=`<div class="slab">${updated?"수정 제출되었습니다":"제출되었습니다"} · 팀 구성 완료 여부: ${esc(d.done)}</div>
+  <dl class="kv">${d.teamName?`<dt>팀명</dt><dd>${esc(d.teamName)}</dd>`:""}
+  <dt>이름</dt><dd>${esc(d.name)}</dd><dt>학번</dt><dd>${esc(d.sid)}</dd><dt>주전공</dt><dd>${esc(d.major)}</dd>
+  <dt>복수/연계/부</dt><dd>${esc(d.minor||"—")}</dd><dt>역할</dt><dd>${esc(d.roles)}${d.otherRole?` (${esc(d.otherRole)})`:""}</dd>
+  ${d.size?`<dt>희망 인원</dt><dd>${esc(d.size)}명</dd>`:""}<dt>계정</dt><dd>${esc(d.account)}</dd>${d.email?`<dt>동덕 이메일</dt><dd>${esc(d.email)}</dd>`:""}
+  <dt>학적상태</dt><dd>${esc(d.status)}${d.statusOther?` (${esc(d.statusOther)})`:""}</dd></dl>
+  <p class="small mute" style="margin:0">내용을 바꾸려면 같은 학번으로 다시 제출하세요. 팀명은 예선 PT 제출 전까지 바꿀 수 있습니다.</p>`;
+  s.scrollIntoView({behavior:"auto",block:"start"});
+}
+
+$("form").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const d=readForm(),err=check(d),m=$("formMsg");
+  if(err){m.className="msg bad";m.textContent=err;return}
+  if(!configured){m.className="msg bad";m.textContent="제출 주소가 설정되지 않아 제출할 수 없습니다. 담당 교수자에게 알려 주세요.";return}
+  $("submitBtn").disabled=true;m.className="msg";m.textContent="제출 중…";
+  try{
+    const r=await fetch(SCRIPT_URL,{method:"POST",body:JSON.stringify(d)});
+    const j=await r.json();
+    if(!j.ok)throw new Error(j.error||"fail");
+    m.className="msg ok";m.textContent="제출되었습니다.";showDone(d,j.updated);
+  }catch(x){
+    m.className="msg bad";
+    m.textContent=x&&x.message&&x.message!=="fail"&&!/fetch|network|JSON/i.test(x.message)?x.message:"제출하지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.";
+  }
+  $("submitBtn").disabled=false;
+});
+}
+</script>
+</body>
+</html>
